@@ -222,6 +222,6 @@
     </section>
 
     <footer>
-        &copy; 2026 PHASE STUDIO | ALL RIGHTS RESERVED.
+        &copy; MADE BY DAKSH
     </footer>
 </body>
